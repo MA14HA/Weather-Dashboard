@@ -1,0 +1,109 @@
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: #444343;   
+    background-size: cover;
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(
+        rgba(238, 118, 82, 0.4), 
+        rgba(231, 60, 126, 0.4),  
+        rgba(35, 166, 213, 0.4),  
+        rgba(35, 213, 171, 0.4)   
+    );
+}
+
+.head {
+    margin: 0;
+    color: #3c2d9c; 
+    font-size:4.2em; 
+    margin-right: 10px;
+    letter-spacing: 2px; 
+    font-weight: 700;
+    font-style: italic;  
+    
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px;
+    margin-bottom: 30px;
+    align-items: center;    
+}
+
+.city-input {
+    padding: 10px 15px;
+    border: 2px solid #ffffff;
+    outline: none;
+    border-radius: 10px;
+    font-size: 1em;
+    width: 250px;    
+}
+
+.search-btn {
+    padding: 12px 25px; 
+    border: none;
+    border-radius: 12px; 
+    background: linear-gradient( #abd7c5, #d3dad7); 
+    color: #0c0707; 
+    font-size: 1.1em; 
+    font-weight: bold;
+    width: 250px;           
+}
+
+.search-btn:hover {
+    background: linear-gradient(#d6eae2, #A8E6CF); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+}
+
+.weather-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+.city-name {
+    font-size: 1.5em;
+    margin-top: 0;
+    color: #333;
+}
+
+.weather-icon {
+    font-size: 4em;
+    margin: 10px 0;
+    color: #FFD700;
+}
+.weather-icon img {
+    width: 100px;
+    height: auto;
+}
+
+.description {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.details p {
+    margin: 5px 0;
+    font-size: 1em;
+    text-align: left;
+    padding-left: 20%;
+}
